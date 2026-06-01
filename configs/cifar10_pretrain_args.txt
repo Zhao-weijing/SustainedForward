@@ -1,0 +1,11 @@
+--task cifar10
+--data_dir ./data
+--save_dir ./artifacts/checkpoints
+--epochs 1
+--subset_fraction 0.01
+--pretrain_batch_size 10000
+--train_batch_size 128
+--test_batch_size 128
+--seed 2222
+--num_workers 4
+

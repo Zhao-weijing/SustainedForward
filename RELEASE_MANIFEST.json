@@ -1,0 +1,46 @@
+{
+  "package": "sf-cifar-minimal-release",
+  "scope": "Minimal public release of the SF CIFAR training path with model code, CIFAR example scripts, and lightweight tests.",
+  "required_files": [
+    "README.md",
+    "requirements.txt",
+    "RELEASE_MANIFEST.json",
+    "configs/cifar10_pretrain_args.txt",
+    "configs/cifar10_train_args.txt",
+    "scripts/check_release_ready.py",
+    "scripts/run_pretrain_cifar10.sh",
+    "scripts/run_train_sf_cifar10.sh",
+    "source/pretrain_reconstruction.py",
+    "source/train_sf.py",
+    "source/sf_release/models/cwconv.py",
+    "source/sf_release/models/reconstructionnet.py",
+    "source/sf_release/models/resnet_re.py",
+    "source/sf_release/data/cifar.py",
+    "source/sf_release/utils/training_checkpoint.py",
+    "tests/test_training_checkpoint.py",
+    "tests/test_sf_model_smoke.py"
+  ],
+  "not_included": [
+    "paper figures and tables",
+    "non-CIFAR dataloaders",
+    "bundled checkpoints",
+    "bundled run logs",
+    "bundled results directories",
+    "zip archives"
+  ],
+  "main_entries": {
+    "pretrain": "source/pretrain_reconstruction.py",
+    "train": "source/train_sf.py"
+  },
+  "model_files": [
+    "source/sf_release/models/cwconv.py",
+    "source/sf_release/models/reconstructionnet.py",
+    "source/sf_release/models/resnet_re.py"
+  ],
+  "configs": {
+    "cifar10_pretrain": "configs/cifar10_pretrain_args.txt",
+    "cifar10_train": "configs/cifar10_train_args.txt"
+  },
+  "privacy_policy": "Repository text must not contain private absolute workspace paths such as /home/<user> or /data/<user>."
+}
+

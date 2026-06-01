@@ -1,0 +1,14 @@
+--task cifar10
+--data_dir ./data
+--recon_checkpoint ./artifacts/checkpoints/pretrained_recon_cifar10.pth
+--output_dir ./runs/cifar10_sf_example
+--epochs 150
+--train_batch_size 128
+--test_batch_size 128
+--lr 0.1
+--lr_min 0.01
+--weight_decay 5e-4
+--dropout 0.2
+--seed 2222
+--num_workers 4
+--devices 0
